@@ -8,6 +8,7 @@ Les informations viennent des avis des éditeurs, du CERT-FR et d'analyses publi
 
 | CVE | Produits | CVSS | Exploitée | Fiche |
 |---|---|---|---|---|
+| CVE-2026-142748 « NemesIIS » | Microsoft .NET Framework (IIS) | 9.8 | Oui | [Lire](CVE-2026-142748/README.md) |
 | CVE-2026-131524 | Cisco ASA et FTD | 10.0 | Oui | [Lire](CVE-2026-131524/README.md) |
 
 **Auteur :** Ilyas Daouda, ingénieur cybersécurité · [LinkedIn](https://www.linkedin.com/in/ilyasdaouda)
